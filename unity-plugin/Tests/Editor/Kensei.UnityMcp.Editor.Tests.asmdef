@@ -1,0 +1,48 @@
+{
+    "name": "Kensei.UnityMcp.Editor.Tests",
+    "rootNamespace": "Kensei.UnityMcp.Tests",
+    "references": [
+        "Kensei.UnityMcp.Editor",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "Newtonsoft.Json.dll",
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.modules.particlesystem",
+            "expression": "",
+            "define": "KENSEI_MCP_PARTICLES"
+        },
+        {
+            "name": "com.unity.ugui",
+            "expression": "1.0.0",
+            "define": "KENSEI_MCP_UGUI"
+        },
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.7.0",
+            "define": "KENSEI_MCP_INPUT_SYSTEM"
+        },
+        {
+            "name": "com.unity.modules.uielements",
+            "expression": "1.0.0",
+            "define": "KENSEI_MCP_UITK"
+        }
+    ],
+    "noEngineReferences": false
+}

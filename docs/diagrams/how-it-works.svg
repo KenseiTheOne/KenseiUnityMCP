@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="462" viewBox="0 0 960 462" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="0.5" stop-color="#111a33"/><stop offset="1" stop-color="#0f2a2e"/></linearGradient>
+<linearGradient id="g-claude" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea580c"/><stop offset="1" stop-color="#9a3412"/></linearGradient>
+<linearGradient id="g-bridge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d28d9"/><stop offset="1" stop-color="#3b0764"/></linearGradient>
+<linearGradient id="g-unity" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d9488"/><stop offset="1" stop-color="#134e4a"/></linearGradient>
+<linearGradient id="g-file" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e2e8f0"/></marker>
+<marker id="arrow-dim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5eead4"/></marker>
+<marker id="arrow-violet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c4b5fd"/></marker>
+<marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fcd34d"/></marker>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0 L0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/></pattern>
+</defs>
+<rect width="960" height="462" rx="18" fill="url(#bg)"/>
+<rect width="960" height="462" rx="18" fill="url(#grid)"/>
+<circle cx="125" cy="215" r="70" fill="#ea580c" opacity="0.18" filter="url(#glow)"/>
+<circle cx="480" cy="215" r="80" fill="#7c3aed" opacity="0.2" filter="url(#glow)"/>
+<circle cx="835" cy="215" r="80" fill="#14b8a6" opacity="0.2" filter="url(#glow)"/>
+<circle cx="68.6" cy="26.5" r="1.3" fill="#ffffff" opacity="0.24"/>
+<circle cx="107.4" cy="23.4" r="1.0" fill="#ffffff" opacity="0.37"/>
+<circle cx="56.1" cy="94.4" r="0.8" fill="#ffffff" opacity="0.58"/>
+<circle cx="114.6" cy="71.9" r="1.0" fill="#ffffff" opacity="0.22"/>
+<circle cx="53.2" cy="46.1" r="0.8" fill="#ffffff" opacity="0.42"/>
+<circle cx="105.6" cy="29.3" r="1.3" fill="#ffffff" opacity="0.46"/>
+<circle cx="75.9" cy="70.8" r="1.3" fill="#ffffff" opacity="0.28"/>
+<circle cx="854.1" cy="61.9" r="1.0" fill="#ffffff" opacity="0.34"/>
+<circle cx="57.3" cy="27.4" r="1.0" fill="#ffffff" opacity="0.41"/>
+<circle cx="899.4" cy="74.8" r="0.8" fill="#ffffff" opacity="0.25"/>
+<circle cx="82.7" cy="104.0" r="1.0" fill="#ffffff" opacity="0.22"/>
+<circle cx="904.7" cy="50.6" r="1.0" fill="#ffffff" opacity="0.44"/>
+<circle cx="107.0" cy="105.0" r="1.0" fill="#ffffff" opacity="0.48"/>
+<circle cx="899.7" cy="78.2" r="1.3" fill="#ffffff" opacity="0.53"/>
+<circle cx="847.9" cy="22.0" r="1.0" fill="#ffffff" opacity="0.34"/>
+<circle cx="111.6" cy="89.1" r="0.8" fill="#ffffff" opacity="0.50"/>
+<circle cx="927.5" cy="27.3" r="1.0" fill="#ffffff" opacity="0.36"/>
+<circle cx="810.5" cy="97.8" r="1.0" fill="#ffffff" opacity="0.48"/>
+<circle cx="892.4" cy="106.2" r="0.8" fill="#ffffff" opacity="0.23"/>
+<circle cx="42.7" cy="63.6" r="1.3" fill="#ffffff" opacity="0.27"/>
+<circle cx="811.9" cy="74.9" r="1.0" fill="#ffffff" opacity="0.58"/>
+<circle cx="123.6" cy="61.1" r="1.3" fill="#ffffff" opacity="0.52"/>
+<circle cx="78.9" cy="63.3" r="1.0" fill="#ffffff" opacity="0.22"/>
+<circle cx="30.1" cy="29.9" r="1.3" fill="#ffffff" opacity="0.22"/>
+<circle cx="20.0" cy="105.4" r="1.3" fill="#ffffff" opacity="0.21"/>
+<circle cx="151.1" cy="77.1" r="1.0" fill="#ffffff" opacity="0.44"/>
+<text x="480.0" y="44" text-anchor="middle" font-size="23" fill="#f8fafc" font-weight="700">How KenseiUnityMCP works</text>
+<text x="480.0" y="69" text-anchor="middle" font-size="13.5" fill="#cbd5e1">Claude drives a live Unity Editor — and keeps the connection through every domain reload</text>
+<rect x="48" y="155" width="160" height="130" rx="16" fill="#000" opacity="0.4"/>
+<rect x="45" y="150" width="160" height="130" rx="16" fill="url(#g-claude)" stroke="#fdba74" stroke-width="1.6"/>
+<text x="125.0" y="190" text-anchor="middle" font-size="28" fill="#fff">🤖</text>
+<text x="125.0" y="222" text-anchor="middle" font-size="18" fill="#ffffff" font-weight="700">Claude Code</text>
+<text x="125.0" y="243" text-anchor="middle" font-size="12.5" fill="#fed7aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">MCP client</text>
+<rect x="383" y="155" width="200" height="130" rx="16" fill="#000" opacity="0.4"/>
+<rect x="380" y="150" width="200" height="130" rx="16" fill="url(#g-bridge)" stroke="#c4b5fd" stroke-width="1.6"/>
+<text x="480.0" y="190" text-anchor="middle" font-size="28" fill="#fff">🌉</text>
+<text x="480.0" y="222" text-anchor="middle" font-size="18" fill="#ffffff" font-weight="700">Bridge</text>
+<text x="480.0" y="243" text-anchor="middle" font-size="12.5" fill="#ddd6fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">kensei-unity-mcp</text>
+<text x="480.0" y="262" text-anchor="middle" font-size="12" fill="#e2e8f0" opacity="0.85">Node · outside Unity</text>
+<rect x="738" y="155" width="190" height="130" rx="16" fill="#000" opacity="0.4"/>
+<rect x="735" y="150" width="190" height="130" rx="16" fill="url(#g-unity)" stroke="#5eead4" stroke-width="1.6"/>
+<text x="830.0" y="190" text-anchor="middle" font-size="28" fill="#fff">🎮</text>
+<text x="830.0" y="222" text-anchor="middle" font-size="18" fill="#ffffff" font-weight="700">Unity Editor</text>
+<text x="830.0" y="243" text-anchor="middle" font-size="12.5" fill="#99f6e4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">com.kensei.unitymcp</text>
+<text x="830.0" y="262" text-anchor="middle" font-size="12" fill="#e2e8f0" opacity="0.85">tools run on the main thread</text>
+<line x1="212" y1="208.0" x2="372" y2="208.0" stroke="#e2e8f0" stroke-width="2.2" marker-end="url(#arrow)"/>
+<line x1="372" y1="222.0" x2="212" y2="222.0" stroke="#94a3b8" stroke-width="2.2" marker-end="url(#arrow-dim)"/>
+<text x="292.0" y="197.0" text-anchor="middle" font-size="12.5" fill="#f8fafc" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">stdio</text>
+<text x="292.0" y="245.0" text-anchor="middle" font-size="11.5" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">MCP</text>
+<line x1="587" y1="208.0" x2="727" y2="208.0" stroke="#e2e8f0" stroke-width="2.2" marker-end="url(#arrow)"/>
+<line x1="727" y1="222.0" x2="587" y2="222.0" stroke="#94a3b8" stroke-width="2.2" marker-end="url(#arrow-dim)"/>
+<text x="657.0" y="197.0" text-anchor="middle" font-size="12.5" fill="#f8fafc" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">TCP 127.0.0.1</text>
+<text x="657.0" y="245.0" text-anchor="middle" font-size="11.5" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">NDJSON + token</text>
+<path d="M 560 146 C 610 110, 690 110, 760 146" fill="none" stroke="#fcd34d" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#arrow-amber)"/>
+<text x="660" y="112" text-anchor="middle" font-size="11.5" fill="#fde68a" font-weight="600">domain reload → reconnect, the call carries over</text>
+<rect x="303" y="326" width="360" height="54" rx="12" fill="#000" opacity="0.4"/>
+<rect x="300" y="322" width="360" height="54" rx="12" fill="url(#g-file)" stroke="#64748b" stroke-width="1.3"/>
+<text x="322" y="355" text-anchor="start" font-size="18" fill="#fff">📄</text>
+<text x="350" y="345" text-anchor="start" font-size="12.5" fill="#e2e8f0" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">~/.kensei-unity-mcp/instances/&lt;id&gt;.json</text>
+<text x="350" y="364" text-anchor="start" font-size="11.5" fill="#94a3b8">project path · pid · port · token</text>
+<path d="M 830 286 C 830 332, 760 349, 666 349" fill="none" stroke="#5eead4" stroke-width="1.8" marker-end="url(#arrow-teal)"/>
+<text x="846" y="316" text-anchor="start" font-size="11.5" fill="#99f6e4">announces itself</text>
+<path d="M 480 320 L 480 290" fill="none" stroke="#c4b5fd" stroke-width="1.8" marker-end="url(#arrow-violet)"/>
+<text x="490" y="308" text-anchor="start" font-size="11.5" fill="#ddd6fe">finds the Editor</text>
+<rect x="18.0" y="404" width="300" height="44" rx="22" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+<text x="42.0" y="433" text-anchor="middle" font-size="17" fill="#fff">🔁</text>
+<text x="62.0" y="423" text-anchor="start" font-size="13" fill="#f8fafc" font-weight="700">One call, one result</text>
+<text x="62.0" y="439" text-anchor="start" font-size="11" fill="#94a3b8">recompile &amp; play mode answer after the reload</text>
+<rect x="330.0" y="404" width="300" height="44" rx="22" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+<text x="354.0" y="433" text-anchor="middle" font-size="17" fill="#fff">🎯</text>
+<text x="374.0" y="423" text-anchor="start" font-size="13" fill="#f8fafc" font-weight="700">Right Editor, always</text>
+<text x="374.0" y="439" text-anchor="start" font-size="11" fill="#94a3b8">picked by session directory, worktrees too</text>
+<rect x="642.0" y="404" width="300" height="44" rx="22" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+<text x="666.0" y="433" text-anchor="middle" font-size="17" fill="#fff">🛠</text>
+<text x="686.0" y="423" text-anchor="start" font-size="13" fill="#f8fafc" font-weight="700">40 tools</text>
+<text x="686.0" y="439" text-anchor="start" font-size="11" fill="#94a3b8">logs · tests · screenshots · C# · scenes</text>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "name": "com.kensei.unitymcp",
+  "version": "0.3.1",
+  "displayName": "Kensei Unity MCP",
+  "description": "Editor plugin for the kensei-unity-mcp bridge: lets an MCP client (Claude Code) recompile, read logs, drive Play Mode, run EditMode and PlayMode tests as background jobs, take screenshots, run C# and menu items in the open Unity Editor, and call project tools marked with [UnityTool].",
+  "unity": "6000.3",
+  "license": "MIT",
+  "author": {
+    "name": "Kensei"
+  },
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.2",
+    "com.unity.test-framework": "1.6.0"
+  }
+}

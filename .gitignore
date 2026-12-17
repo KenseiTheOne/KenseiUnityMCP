@@ -1,0 +1,34 @@
+# Unity (TestProject~ and any project opened from this repo)
+**/Library/
+**/Temp/
+**/Logs/
+**/UserSettings/
+**/obj/
+**/Build/
+**/Builds/
+*.csproj
+*.sln
+*.pidb
+*.userprefs
+.vs/
+.idea/
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+*.tgz
+# bridge/dist/ is committed on purpose: installs by git tag (npx) run it without a build step.
+
+# End-to-end script output (screenshots, Editor log)
+e2e-output/
+
+# Secrets and local environment
+.env
+.env.*
+*.ulf
+*.alf
+
+# OS
+.DS_Store
+Thumbs.db

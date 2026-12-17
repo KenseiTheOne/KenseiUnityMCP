@@ -1,0 +1,20 @@
+{
+  "name": "kensei-unity-mcp",
+  "version": "0.3.1",
+  "description": "MCP stdio bridge to the KenseiUnityMCP Unity Editor plugin (install by git tag: npx -y github:KenseiTheOne/KenseiUnityMCP#<tag>)",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "kensei-unity-mcp": "bridge/dist/index.js"
+  },
+  "files": [
+    "bridge/dist/*.js",
+    "bridge/package.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.31.0"
+  }
+}

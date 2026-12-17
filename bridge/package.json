@@ -1,0 +1,30 @@
+{
+  "name": "kensei-unity-mcp",
+  "version": "0.3.1",
+  "description": "MCP stdio bridge to the KenseiUnityMCP Unity Editor plugin",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "kensei-unity-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "test": "npm run build && tsc -p tsconfig.test.json && vitest run",
+    "smoke": "node scripts/smoke.mjs",
+    "check-dist": "node scripts/check-dist.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.31.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.0.0"
+  }
+}
